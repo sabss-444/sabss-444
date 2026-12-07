@@ -1,4 +1,4 @@
-# HELLOOOOO
+# HELLO!!
 
 I am a data science student at City St Georges University
 Welcome to my GitHub account
